@@ -88,7 +88,7 @@ export default function Home() {
   return (
     <div className="flex flex-col h-screen max-w-2xl mx-auto bg-gradient-to-b from-slate-900 to-slate-800 text-white">
       {/* Header */}
-      <header className="flex items-center gap-4 px-4 py-4 border-b border-slate-700 bg-slate-900/80 backdrop-blur-sm">
+      <header className="flex items-center gap-3 px-4 py-4 border-b border-slate-700 bg-slate-900/80 backdrop-blur-sm">
         <div className="w-10 h-10 rounded-full bg-emerald-500 flex items-center justify-center text-lg font-bold shadow-md shadow-emerald-500/30">
           📘
         </div>
